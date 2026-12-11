@@ -1,0 +1,5 @@
+node_modules/
+.board/
+.next/
+.DS_Store
+.env
